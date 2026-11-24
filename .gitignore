@@ -1,0 +1,31 @@
+# R
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# Dados processados (gerados pelo 02_preprocess.R)
+data/processed/
+
+# Saídas intermediárias geradas pelos scripts
+outputs/figuras/
+outputs/tabelas/
+outputs/logs/
+outputs/figuras_finais/*_original.png
+
+# renv (apenas o lockfile é versionado)
+renv/library/
+renv/local/
+renv/staging/
+
+# Arquivos locais fora do repositório
+R/cv_espacial.R
+tcc_replie/
+docs/Aprendizado*.docx
+docs/README_antigo.md
+docs/Relatorio_Final_SISPEQ_Vergani.pdf
+docs/TCC1-*
+docs/decisoes_metodologicas.md
+docs/helper_original_completo.R
+docs/projeto_*/
+docs/variables.txt
