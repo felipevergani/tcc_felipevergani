@@ -127,4 +127,4 @@ O `00_ambiente.R` grava a configuração da máquina em `outputs/tabelas/00_ambi
 
 ## Como citar
 
-VERGANI, Felipe Brun. **Aprendizado de máquina na modelagem de dados censurados**: estoque de carbono do solo em profundidade. 2026. Trabalho de Conclusão de Curso (Bacharelado em Ciência da Computação) – Universidade Tecnológica Federal do Paraná, Santa Helena, 2026.
+VERGANI, F. B. ROCHA, D. M. ROSA, A. S. **Aprendizado de máquina na modelagem de dados censurados**: estoque de carbono do solo em profundidade. 2026. Trabalho de Conclusão de Curso (Bacharelado em Ciência da Computação) – Universidade Tecnológica Federal do Paraná, Santa Helena, 2026.
